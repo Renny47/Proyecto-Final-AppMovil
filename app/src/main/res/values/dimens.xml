@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- Border (brutalist) -->
+    <dimen name="border_width">2dp</dimen>
+    <dimen name="border_thick">3dp</dimen>
+
+    <!-- Corner radius (brutalist = sharp) -->
+    <dimen name="corner_none">0dp</dimen>
+    <dimen name="corner_sm">2dp</dimen>
+
+    <!-- Card -->
+    <dimen name="card_padding">16dp</dimen>
+
+    <!-- Bottom Nav -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_xxl">24sp</dimen>
+    <dimen name="text_display">32sp</dimen>
+
+    <!-- Button height -->
+    <dimen name="btn_height">52dp</dimen>
+
+    <!-- Input height -->
+    <dimen name="input_height">56dp</dimen>
+
+    <!-- Slider height -->
+    <dimen name="slider_height">200dp</dimen>
+
+    <!-- ViewPager2 slider offsets -->
+    <dimen name="page_margin">8dp</dimen>
+    <dimen name="page_offset">16dp</dimen>
+
+    <!-- Vehicle card image -->
+    <dimen name="vehicle_card_image">120dp</dimen>
+</resources>

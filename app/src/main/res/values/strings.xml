@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">VehiculosITLA</string>
+
+    <!-- Auth -->
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="activate">Activar Cuenta</string>
+    <string name="forgot_password">Olvidé mi contraseña</string>
+    <string name="matricula">Matrícula</string>
+    <string name="password">Contraseña</string>
+    <string name="new_password">Nueva Contraseña</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+    <string name="token">Token de activación</string>
+    <string name="logout">Cerrar Sesión</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_vehicles">Vehículos</string>
+    <string name="nav_news">Noticias</string>
+    <string name="nav_forum">Foro</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Modules -->
+    <string name="my_vehicles">Mis Vehículos</string>
+    <string name="maintenance">Mantenimientos</string>
+    <string name="fuel">Combustible</string>
+    <string name="tires">Gomas</string>
+    <string name="expenses">Gastos</string>
+    <string name="income">Ingresos</string>
+    <string name="catalog">Catálogo</string>
+    <string name="videos">Videos</string>
+    <string name="about">Acerca de</string>
+    <string name="forum">Foro</string>
+
+    <!-- Actions -->
+    <string name="add">Agregar</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Eliminar</string>
+    <string name="search">Buscar</string>
+    <string name="loading">Cargando…</string>
+    <string name="retry">Reintentar</string>
+    <string name="see_all">Ver todo</string>
+    <string name="reply">Responder</string>
+    <string name="create_topic">Crear tema</string>
+
+    <!-- Vehicle fields -->
+    <string name="plate">Placa</string>
+    <string name="chassis">Chasis</string>
+    <string name="brand">Marca</string>
+    <string name="model">Modelo</string>
+    <string name="year">Año</string>
+    <string name="wheels">Cantidad de ruedas</string>
+    <string name="photo">Foto</string>
+
+    <!-- Financial -->
+    <string name="total_maintenance">Total mantenimientos</string>
+    <string name="total_fuel">Total combustible</string>
+    <string name="total_expenses">Total gastos</string>
+    <string name="total_income">Total ingresos</string>
+    <string name="total_invested">Total invertido</string>
+    <string name="balance">Balance</string>
+
+    <!-- Errors -->
+    <string name="error_network">Error de conexión</string>
+    <string name="error_generic">Ocurrió un error</string>
+    <string name="error_empty">Este campo es requerido</string>
+    <string name="no_results">Sin resultados</string>
+</resources>

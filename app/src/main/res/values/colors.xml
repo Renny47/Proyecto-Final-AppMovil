@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_primary">#0F0F0F</color>
+    <color name="bg_surface">#1A1A1A</color>
+    <color name="bg_card">#242424</color>
+    <color name="bg_input">#1E1E1E</color>
+
+    <!-- Lima / Accent -->
+    <color name="lima">#CCFF00</color>
+    <color name="lima_dark">#99CC00</color>
+    <color name="lima_dim">#2A3300</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F0F0F0</color>
+    <color name="text_secondary">#888888</color>
+    <color name="text_hint">#555555</color>
+    <color name="text_on_lima">#0F0F0F</color>
+
+    <!-- Borders (brutalist) -->
+    <color name="border">#333333</color>
+    <color name="border_focus">#CCFF00</color>
+
+    <!-- States -->
+    <color name="error">#FF453A</color>
+    <color name="success">#32D74B</color>
+    <color name="warning">#FFD60A</color>
+
+    <!-- Tire states -->
+    <color name="tire_buena">#32D74B</color>
+    <color name="tire_regular">#FFD60A</color>
+    <color name="tire_mala">#FF453A</color>
+    <color name="tire_reemplazada">#888888</color>
+
+    <!-- Misc -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay">#CC0F0F0F</color>
+</resources>

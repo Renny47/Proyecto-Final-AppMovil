@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.vehiculositla.ui.dashboard.DashboardFragment"
+        android:label="Inicio" />
+
+    <fragment
+        android:id="@+id/vehiclesFragment"
+        android:name="com.example.vehiculositla.ui.vehicles.VehiclesFragment"
+        android:label="Mis Vehículos" />
+
+    <fragment
+        android:id="@+id/newsFragment"
+        android:name="com.example.vehiculositla.ui.news.NewsFragment"
+        android:label="Noticias" />
+
+    <fragment
+        android:id="@+id/forumFragment"
+        android:name="com.example.vehiculositla.ui.forum.ForumFragment"
+        android:label="Foro" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.vehiculositla.ui.profile.ProfileFragment"
+        android:label="Perfil" />
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.example.vehiculositla.ui.catalog.CatalogFragment"
+        android:label="Catálogo" />
+
+    <fragment
+        android:id="@+id/videosFragment"
+        android:name="com.example.vehiculositla.ui.videos.VideosFragment"
+        android:label="Videos" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.vehiculositla.ui.about.AboutFragment"
+        android:label="Acerca de" />
+
+</navigation>
